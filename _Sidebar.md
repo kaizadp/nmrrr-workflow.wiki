@@ -1,5 +1,7 @@
 Welcome to the nmrrr wiki!
 
-* [[Processing data in MNova]]
+* Using MestreNova
 
-* [[Exporting files from MNova]]
+    * [[Processing data in MNova]]
+
+    * [[Exporting files from MNova]]
