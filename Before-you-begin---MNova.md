@@ -7,7 +7,7 @@ perform these steps before running the R scripts for post-processing analysis.
 - perform manual correction to fine-tune phasing
 2. baseline correction
 - perform manual baseline correction
-  - ablative method preferred for environmental/soil samples
+  - ablative method preferred for environmental/soil samples (FIND REF)
 3. line fitting and peak picking
 - create new fitting region (typically 0-10 ppm)
 - perform automatic peak picking
